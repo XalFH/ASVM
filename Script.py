@@ -230,23 +230,23 @@ Nᴀᴍᴇ - {}
 
     MELCOW_ENG = """<b>👋 ʜᴇʏ {},\n\n🍁 ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ\n🌟 {} \n\n🔍 ʜᴇʀᴇ ʏᴏᴜ ᴄᴀɴ ꜱᴇᴀʀᴄʜ ʏᴏᴜʀ ꜰᴀᴠᴏᴜʀɪᴛᴇ ᴍᴏᴠɪᴇꜱ ᴏʀ ꜱᴇʀɪᴇꜱ ʙʏ ᴊᴜꜱᴛ ᴛʏᴘɪɴɢ ɪᴛ'ꜱ ɴᴀᴍᴇ 🔎\n\n⚠️ ɪꜰ ʏᴏᴜ'ʀᴇ ʜᴀᴠɪɴɢ ᴀɴʏ ᴘʀᴏʙʟᴇᴍ ʀᴇɢᴀʀᴅɪɴɢ ᴅᴏᴡɴʟᴏᴀᴅɪɴɢ ᴏʀ ꜱᴏᴍᴇᴛʜɪɴɢ ᴇʟꜱᴇ ᴛʜᴇɴ ᴍᴇꜱꜱᴀɢᴇ ʜᴇʀᴇ 👇</b>"""
 
-    NORSLTS = """ 
+        NORSLTS = """ 
 #NoResults
 
 Iᴅ : <code>{}</code>
 Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
-    
-        CAPTION = """<b>🍿 <a href="https://t.me/dreamxbotz">{file_name}</a></b>
+
+    CAPTION = """<b>🍿 <a href="https://t.me/dreamxbotz">{file_name}</a></b>
 
 <blockquote>⚠️ <i>Auto-delete active — save this file to Saved Messages now!</i></blockquote>
 
 <b>◈ ━━━━━━━━━━━━━━ ◈
 ⚜️ ᴘᴏᴡᴇʀᴇᴅ ʙʏ : <a href="https://t.me/dreamxbotz">ᴅʀᴇᴀᴍxʙᴏᴛᴢ</a></b>"""
 
-    
     MOVIE_UPDATE_NOTIFY_TXT = """
+
 <b><a href={poster_url}>📥</a><a href={imdb_url}>New {tag} Added</a></b>
 
 <blockquote>✨ ᴛɪᴛʟᴇ : <code>{filename} {year}</code>
