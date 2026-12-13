@@ -2258,21 +2258,29 @@ async def auto_filter(client, msg, spoll=False):
                     cap += f"<b>\n{idx}. <a href='https://telegram.me/{temp.U_NAME}?start=file_{message.chat.id}_{file.file_id}'>[{get_size(file.file_size)}] {clean_filename(file.file_name)}\n</a></b>"
         else:
             temp.IMDB_CAP[message.from_user.id] = None
-            group_title = message.chat.title or temp.B_LINK or 'ᴅʀᴇᴀᴍxʙᴏᴛᴢ'
+            group_title = html.escape(str(message.chat.title or temp.B_LINK or 'ᴅʀᴇᴀᴍxʙᴏᴛᴢ'))
+            safe_search = html.escape(str(search))
+            user_mention = message.from_user.mention if message.from_user else "User"
+            intro_para = (
+                f"✨ <b>ʜᴇʏ {user_mention}, ʜᴇʀᴇ ᴀʀᴇ ᴛʜᴇ ʀᴇꜱᴜʟᴛꜱ ꜰᴏʀ ʏᴏᴜʀ ʀᴇǫᴜᴇꜱᴛ!</b>\n"
+                f"🍿 <i>Select your preferred quality, language, or season from the buttons below.</i>\n\n"
+            )
             if ULTRA_FAST_MODE:
                 cap = (
-                    f"<blockquote>🎬 <b>ᴛɪᴛʟᴇ :</b> <code>{search}</code>\n"
+                    f"{intro_para}"
+                    f"<blockquote>🎬 <b>ᴛɪᴛʟᴇ :</b> <code>{safe_search}</code>\n"
                     f"⚡ <b>ꜱᴘᴇᴇᴅ :</b> <code>{remaining_seconds}s</code>\n"
-                    f"👤 <b>ʀᴇǫᴜᴇꜱᴛᴇᴅ ʙʏ :</b> {message.from_user.mention}</blockquote>\n\n"
+                    f"👤 <b>ʀᴇǫᴜᴇꜱᴛᴇᴅ ʙʏ :</b> {user_mention}</blockquote>\n\n"
                     f"⚜️ <b>ᴘᴏᴡᴇʀᴇᴅ ʙʏ :</b> {group_title}\n"
                     f"📂 <b><u>ʏᴏᴜʀ ʀᴇǫᴜᴇꜱᴛᴇᴅ ꜰɪʟᴇꜱ</u> 👇</b>\n\n"
                 )
             else:
                 cap = (
-                    f"<blockquote>🎬 <b>ᴛɪᴛʟᴇ :</b> <code>{search}</code>\n"
+                    f"{intro_para}"
+                    f"<blockquote>🎬 <b>ᴛɪᴛʟᴇ :</b> <code>{safe_search}</code>\n"
                     f"📦 <b>ᴛᴏᴛᴀʟ ꜰɪʟᴇꜱ :</b> <code>{total_results}</code>\n"
                     f"⚡ <b>ꜱᴘᴇᴇᴅ :</b> <code>{remaining_seconds}s</code>\n"
-                    f"👤 <b>ʀᴇǫᴜᴇꜱᴛᴇᴅ ʙʏ :</b> {message.from_user.mention}</blockquote>\n\n"
+                    f"👤 <b>ʀᴇǫᴜᴇꜱᴛᴇᴅ ʙʏ :</b> {user_mention}</blockquote>\n\n"
                     f"⚜️ <b>ᴘᴏᴡᴇʀᴇᴅ ʙʏ :</b> {group_title}\n"
                     f"📂 <b><u>ʏᴏᴜʀ ʀᴇǫᴜᴇꜱᴛᴇᴅ ꜰɪʟᴇꜱ</u> 👇</b>\n\n"
                 )
