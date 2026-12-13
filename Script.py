@@ -238,7 +238,12 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """<b><a href="https://t.me/dreamxbotz">{file_name}</a></b>\n\n<b>⚜️ Powered By : <a href="https://t.me/dreamxbotz">[ ᴅʀᴇᴀᴍxʙᴏᴛᴢ ]</a></b>"""
+        CAPTION = """<b>🍿 <a href="https://t.me/dreamxbotz">{file_name}</a></b>
+
+<blockquote>⚠️ <i>Auto-delete active — save this file to Saved Messages now!</i></blockquote>
+
+<b>◈ ━━━━━━━━━━━━━━ ◈
+⚜️ ᴘᴏᴡᴇʀᴇᴅ ʙʏ : <a href="https://t.me/dreamxbotz">ᴅʀᴇᴀᴍxʙᴏᴛᴢ</a></b>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
