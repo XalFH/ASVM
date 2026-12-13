@@ -36,6 +36,13 @@ lock = asyncio.Lock()
 
 logger = logging.getLogger(__name__)
 
+script.CAPTION = """<b>🍿 <a href="https://t.me/dreamxbotz">{file_name}</a></b>
+
+<blockquote>⚠️ <i>Auto-delete active — save this file to Saved Messages now!</i></blockquote>
+
+<b>◈ ━━━━━━━━━━━━━━ ◈
+⚜️ ᴘᴏᴡᴇʀᴇᴅ ʙʏ : <a href="https://t.me/dreamxbotz">ᴅʀᴇᴀᴍxʙᴏᴛᴢ</a></b>"""
+
 TIMEZONE = "Asia/Kolkata"
 BUTTON = {}
 BUTTONS = {}
