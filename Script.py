@@ -235,12 +235,11 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 
-    CAPTION = """<b>🍿 <a href="https://t.me/dreamxbotz">{file_name}</a></b>
+    CAPTION = """<b>Title: <a href="https://t.me/askadrama">{file_name}</a></b>
 
-<blockquote>⚠️ <i>Auto-delete active — save this file to Saved Messages now!</i></blockquote>
-
-<b>◈ ━━━━━━━━━━━━━━ ◈
-⚜️ ᴘᴏᴡᴇʀᴇᴅ ʙʏ : <a href="https://t.me/dreamxbotz">ᴅʀᴇᴀᴍxʙᴏᴛᴢ</a></b>"""
+  <i>﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌</i>
+  
+✦ ִ ࣪ ˖ ࣪ ᨰꫀᥣᥴ᥆ꩇꫀ ! ᰔ ִ ׄ in <a href="https://t.me/askadrama">AskaDrama</a></b>"""
 
     MOVIE_UPDATE_NOTIFY_TXT = """
 <b><a href={poster_url}>📥</a><a href={imdb_url}>New {tag} Added</a></b>
