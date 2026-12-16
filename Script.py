@@ -239,7 +239,7 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 
   <i>﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌</i>
   
-✦ ִ ࣪ ˖ ࣪ ᨰꫀᥣᥴ᥆ꩇꫀ ! ᰔ ִ ׄ in <a href="https://t.me/askadrama">AskaDrama</a></b>"""
+✦ ִ ࣪ ˖ ࣪ ᨰꫀᥣᥴ᥆ꩇꫀ ! ᰔ ִ ׄ in <a href="https://t.me/askadrama">AskaDrama ⋆</a></b>"""
 
     MOVIE_UPDATE_NOTIFY_TXT = """
 <b><a href={poster_url}>📥</a><a href={imdb_url}>New {tag} Added</a></b>
